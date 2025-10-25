@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tab Info Viewer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>Current Tab Info</h2>
+      <p><strong>Title:</strong> <span id="title">Loading...</span></p>
+      <p><strong>URL:</strong> <span id="url">Loading...</span></p>
+
+      <!-- Capture Screenshot Button -->
+      <button class="captureBtn">📸 Capture Screenshot</button>
+
+      <!-- Loader -->
+      <div class="loader" id="loader"></div>
+
+      <!-- Screenshot Image -->
+      <img id="screenshotImg" alt="Screenshot will appear here" />
+
+      <!-- Success Message -->
+      <div class="successText" id="successText">Screenshot Captured ✅</div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
